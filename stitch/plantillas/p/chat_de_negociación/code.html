@@ -1,0 +1,319 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AgroConnect | Negotiations Chat</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#23501e",
+                        "on-error-container": "#93000a",
+                        "background": "#fbf9f8",
+                        "primary-container": "#2d5a27",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#005e17",
+                        "on-surface": "#1b1c1c",
+                        "tertiary": "#00440e",
+                        "inverse-primary": "#a1d494",
+                        "primary-fixed-dim": "#a1d494",
+                        "surface": "#fbf9f8",
+                        "inverse-surface": "#303030",
+                        "surface-container-highest": "#e4e2e1",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae8e7",
+                        "on-tertiary-container": "#75d974",
+                        "secondary-fixed": "#ffdcc5",
+                        "surface-container-low": "#f6f3f2",
+                        "outline": "#72796e",
+                        "on-primary-container": "#9dd090",
+                        "secondary-fixed-dim": "#f4bb92",
+                        "outline-variant": "#c2c9bb",
+                        "on-background": "#1b1c1c",
+                        "secondary": "#805533",
+                        "on-secondary-fixed-variant": "#653d1e",
+                        "surface-tint": "#3b6934",
+                        "surface-container": "#f0eded",
+                        "primary": "#154212",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#794e2e",
+                        "primary-fixed": "#bcf0ae",
+                        "on-tertiary-fixed-variant": "#005313",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#002201",
+                        "on-surface-variant": "#42493e",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary-fixed-dim": "#78dc77",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#301400",
+                        "on-tertiary-fixed": "#002204",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e2e1",
+                        "secondary-container": "#fdc39a",
+                        "surface-bright": "#fbf9f8",
+                        "tertiary-fixed": "#94f990"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .chat-bubble-received {
+            border-radius: 4px 20px 20px 20px;
+        }
+        .chat-bubble-sent {
+            border-radius: 20px 20px 4px 20px;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c2c9bb;
+            border-radius: 10px;
+        }
+        .glass-effect {
+            backdrop-filter: blur(8px);
+            background: rgba(251, 249, 248, 0.8);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md overflow-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface dark:bg-surface-dim shadow-sm">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-display-lg text-headline-lg-mobile font-bold text-primary dark:text-primary-fixed-dim">AGROCONNECT</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-surface-container-high transition-colors active:scale-95">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<!-- Desktop Split View Layout -->
+<main class="pt-16 pb-20 md:pb-0 h-screen flex">
+<!-- Sidebar: Conversation List (Visible on Desktop, Full screen toggle on mobile) -->
+<aside class="w-full md:w-80 lg:w-96 border-r border-outline-variant bg-surface flex flex-col transition-all duration-300" id="chat-list">
+<div class="p-4 border-b border-outline-variant">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-2.5 pl-10 pr-4 focus:ring-2 focus:ring-primary text-label-md" placeholder="Search negotiations..." type="text">
+</div>
+</div>
+<div class="flex-1 overflow-y-auto">
+<!-- Active Conversation Item -->
+<div class="flex items-center gap-4 p-4 cursor-pointer transition-colors bg-secondary-container/20 border-r-4 border-primary">
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A professional portrait of a Colombian coffee producer wearing a traditional hat, set against a background of lush green coffee plantations. The lighting is warm and natural, emphasizing trust and agricultural expertise. High-end photography style with soft focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjMXYM0orFKQTSr7aoivaPSs8KFRGT5lwrI-5dDhbP4tvcbeQt-9HlJyFR-U5qqeZ0EB-dneI-dvQuvRoRfiFfF8Hq2rc61T7bnHUVcYK5ZAyKU4B8p0iGb0BfEIle9dCffiJ2KsQGGNu4C-0bKD_nmXQcFlGbV9MUcAUhWJlvSWLX6-WljD8ZAqM4HuumXUpHiYBJCbGShqPorIi-Jrtm9T5zy2KwvbjSOjFUi0lJEHwbLMYD_mmLE2i4TLy_8kCPFMMkYjkn-6A">
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-tertiary-fixed rounded-full border-2 border-white"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-0.5">
+<h3 class="font-label-md text-on-surface truncate">Carlos Buendía</h3>
+<span class="text-[10px] text-on-surface-variant uppercase font-bold">Live</span>
+</div>
+<p class="text-label-sm text-on-surface-variant truncate">I can offer 20 tons at the agreed rate...</p>
+</div>
+</div>
+<!-- Conversation Item -->
+<div class="flex items-center gap-4 p-4 cursor-pointer hover:bg-surface-container transition-colors">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Close up of a cattle rancher in a sunlit field, wearing a denim shirt and holding a leather rope. The aesthetic is rugged and dependable, with soft golden hour lighting reflecting off the farm environment. Professional agricultural documentary style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsp1nyrRCCcb6CrS-1fSh38ZAELQudH1zeZMxH-A5n5foeVbsPEkpNECwH26IU9XcA7WOjbO17nyk9tst9xqhcyP6P0GAYx0nkeCAv5LpxdA6hwbtl_ecK1VyFu-nexRAyg74ntkphlrm6-blhT7zatn5uV7A36Bqthifypz60w-LxuGLQNbbJjyri218KX59xRT_qhvoyedPJX3lCcCJd15G546YDEkImC_trha1Te4sw3SpqtQDNvWK8cJcJ1STHdDLsSZRaeHg">
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-0.5">
+<h3 class="font-label-md text-on-surface truncate">Ganadería del Valle</h3>
+<span class="text-[10px] text-on-surface-variant">10:45 AM</span>
+</div>
+<p class="text-label-sm text-on-surface-variant truncate">Please send the quality certification.</p>
+</div>
+</div>
+<!-- Conversation Item -->
+<div class="flex items-center gap-4 p-4 cursor-pointer hover:bg-surface-container transition-colors">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A macro shot of vibrant green hass avocados being inspected by a hand with clean, professional gloves. The background shows a clean packing facility with soft industrial lighting. The color palette is dominated by fresh greens and neutral grays." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjQbaI4Kn0M12OiAdBT5oOQV9RaqO3lLNbMxI8OQw7qtSUkOD-YS4M0Dpo-kW9Cpg5d8Ik1Fqgj9dizqpjilDMuZHySGXawzWBWQuW5st52z0e4LEERR4HGzPzu0YvXb5KW4wotbHrEnjeAiA0hPKZlxM26q8nLJ61RhJOjsuQ0umDUQX-p31XR9-BTRejUOP2sWuiZru0BC8sqhsFG5NWCRy_TyTo-4It9QGW4Yu58tgM41T648Oxt7BjGgY_4Zq8fjZe2UMizMs">
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-0.5">
+<h3 class="font-label-md text-on-surface truncate">Hass Export S.A.</h3>
+<span class="text-[10px] text-on-surface-variant">Yesterday</span>
+</div>
+<p class="text-label-sm text-on-surface-variant truncate font-bold text-on-surface">Payment confirmed for Lot #892</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content: Detailed Chat View -->
+<section class="hidden md:flex flex-1 flex-col bg-background relative" id="chat-detail">
+<!-- Chat Header -->
+<div class="h-16 flex items-center justify-between px-6 bg-surface border-b border-outline-variant">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Close up portrait of a trusted male producer from the Colombian coffee region, smiling warmly. The lighting is bright and inviting, showcasing a professional yet approachable agricultural business partner. High-quality commercial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVbysiMGocpEWA6XpFz7_Civr3rfX-HhkTSJl8udIqHAaW6UfPL5sG-3btKRsYvb-VNoHPOyxNz6TCGbrBayojToTTbUa593Mj1PD4n7DkkLHNIk3JXDsbHdJNWWveWdVSTUoLNW56hd3RhnRzI2dDRcXxK_RzaRaNa2LH3TttA_ZnKm5qKqLRR8PFxRaFRBbHMqj2njK2uuias1c3SiaiHDQJMZc6_04UVh3sYcRmMQbsPhuJ-7eDqWxX8s2wRUzn7RGSMj49XLc">
+<div>
+<h2 class="font-title-md text-primary">Carlos Buendía</h2>
+<span class="text-label-sm text-tertiary-container flex items-center gap-1">
+<span class="w-1.5 h-1.5 bg-tertiary-container rounded-full animate-pulse"></span>
+                            Online | Negotiation: Coffee Lot #42
+                        </span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">call</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Messages Area -->
+<div class="flex-1 overflow-y-auto p-4 lg:p-8 space-y-6">
+<!-- Date Separator -->
+<div class="flex justify-center">
+<span class="bg-surface-variant/50 text-on-surface-variant text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Today</span>
+</div>
+<!-- Received Message -->
+<div class="flex items-end gap-2 max-w-[85%] lg:max-w-[70%]">
+<div class="chat-bubble-received bg-surface-container-high p-4 text-body-md text-on-surface shadow-sm">
+                        Good morning. I've reviewed your request for the 20 tons of specialty beans. We can meet the delivery timeline of 5 business days.
+                        <div class="text-[10px] text-on-surface-variant mt-2 text-right">09:12 AM</div>
+</div>
+</div>
+<!-- Sent Message -->
+<div class="flex items-end gap-2 max-w-[85%] lg:max-w-[70%] ml-auto">
+<div class="chat-bubble-sent bg-primary text-on-primary p-4 text-body-md shadow-md">
+                        That sounds excellent, Carlos. Could you please provide the latest moisture content readings for this specific lot?
+                        <div class="text-[10px] text-on-primary/70 mt-2 text-right flex items-center justify-end gap-1">
+                            09:15 AM <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+</div>
+</div>
+<!-- Received Message with Image -->
+<div class="flex items-end gap-2 max-w-[85%] lg:max-w-[70%]">
+<div class="chat-bubble-received bg-surface-container-high p-2 shadow-sm">
+<div class="rounded-xl overflow-hidden mb-2">
+<img class="w-full max-h-60 object-cover" data-alt="A professional lab report document showing coffee quality metrics including moisture levels, bean size distribution, and cupping score. The document is held by a hand in a clean laboratory setting. Lighting is crisp and sterile to reflect accuracy and professionalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFj7jibUq68zQoe6OsaG_UBu6WmHErL5djosEqHGdTztKUuskxiT9wy6mmjDOMw4DYl7HM7C7yDazs75ROcGHaFx76wLWBK9tHOB-HCTZI6uW8FdCL4hDWz2zNIMmV11kJQoMzZ3bZ1v8MnvDglTEoRP_fC_8ccu20Zky6wCaLD06h4BPVcQTdtHBtXce--q-JBNPDmHdmxqDHu33fcW9_m2z95-TcZy4tNOqgK0wSXOkN4OvYbaCsbHQJTN-YYcSF-pJs4zld4sw">
+</div>
+<div class="px-2 pb-2">
+<p class="text-body-md text-on-surface">Attached is the lab certificate from this morning. Moisture is stable at 11.2%.</p>
+<div class="text-[10px] text-on-surface-variant mt-2 text-right">09:22 AM</div>
+</div>
+</div>
+</div>
+<!-- Negotiation Card Placeholder -->
+<div class="flex justify-center my-8">
+<div class="bg-white border-2 border-primary-fixed-dim rounded-2xl p-6 max-w-sm w-full shadow-lg text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-2">handshake</span>
+<h4 class="font-title-md text-on-surface">Proposal Received</h4>
+<p class="text-label-md text-on-surface-variant mt-1 mb-4">Total Value: $42,500 USD (20 Tons)</p>
+<div class="flex gap-2 justify-center">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-md active:scale-95 transition-transform">Accept Offer</button>
+<button class="border border-outline text-on-surface px-6 py-2 rounded-lg font-label-md active:scale-95 transition-transform">Counter</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="p-4 bg-surface border-t border-outline-variant">
+<div class="max-w-4xl mx-auto flex items-end gap-3 bg-surface-container-low rounded-2xl p-2 border border-outline-variant focus-within:border-primary transition-colors">
+<button class="p-2 text-primary hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<textarea class="flex-1 bg-transparent border-none focus:ring-0 text-body-md py-2 resize-none max-h-32 min-h-[40px]" placeholder="Type your negotiation message..."></textarea>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</button>
+<button class="bg-primary text-on-primary p-3 rounded-xl shadow-md hover:bg-primary-container transition-all active:scale-90">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Mobile Fallback Illustration (Visible only when list is hidden on mobile) -->
+<div class="md:hidden flex-1 flex flex-col items-center justify-center p-8 text-center bg-background">
+<span class="material-symbols-outlined text-6xl text-outline-variant mb-4">chat_bubble_outline</span>
+<h3 class="font-title-md text-on-surface">Select a chat to begin</h3>
+<p class="text-label-md text-on-surface-variant mt-2">View all your active negotiations and trade messages here.</p>
+<button class="mt-6 bg-primary text-on-primary px-6 py-3 rounded-xl font-label-md shadow-md" onclick="toggleMobileView()">View Conversations</button>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 pb-4 pt-2 bg-surface dark:bg-surface-container-lowest shadow-[0_-4px_12px_rgba(21,66,18,0.05)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-label-sm">Auctions</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">Post</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-xl px-3 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+<span class="font-label-sm text-label-sm">Chat</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</div>
+</nav>
+<script>
+        // Simple logic for demonstrating responsive transitions in prototype
+        function toggleMobileView() {
+            const list = document.getElementById('chat-list');
+            list.classList.remove('hidden');
+            list.classList.add('fixed', 'inset-0', 'z-[60]', 'bg-surface');
+        }
+
+        // Close mobile list toggle (simulated)
+        document.querySelectorAll('#chat-list > div:last-child > div').forEach(item => {
+            item.addEventListener('click', () => {
+                if (window.innerWidth < 768) {
+                    const list = document.getElementById('chat-list');
+                    list.classList.add('hidden');
+                    // In a real app, this would route to the detailed view
+                    alert("Opening conversation view...");
+                }
+            });
+        });
+    </script>
+</body></html>

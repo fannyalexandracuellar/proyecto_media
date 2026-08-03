@@ -1,0 +1,426 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AGROCONNECT - Auction Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed-variant": "#23501e",
+                      "on-error-container": "#93000a",
+                      "background": "#fbf9f8",
+                      "primary-container": "#2d5a27",
+                      "on-error": "#ffffff",
+                      "tertiary-container": "#005e17",
+                      "on-surface": "#1b1c1c",
+                      "tertiary": "#00440e",
+                      "inverse-primary": "#a1d494",
+                      "primary-fixed-dim": "#a1d494",
+                      "surface": "#fbf9f8",
+                      "inverse-surface": "#303030",
+                      "surface-container-highest": "#e4e2e1",
+                      "error": "#ba1a1a",
+                      "surface-container-high": "#eae8e7",
+                      "on-tertiary-container": "#75d974",
+                      "secondary-fixed": "#ffdcc5",
+                      "surface-container-low": "#f6f3f2",
+                      "outline": "#72796e",
+                      "on-primary-container": "#9dd090",
+                      "secondary-fixed-dim": "#f4bb92",
+                      "outline-variant": "#c2c9bb",
+                      "on-background": "#1b1c1c",
+                      "secondary": "#805533",
+                      "on-secondary-fixed-variant": "#653d1e",
+                      "surface-tint": "#3b6934",
+                      "surface-container": "#f0eded",
+                      "primary": "#154212",
+                      "on-primary": "#ffffff",
+                      "on-secondary-container": "#794e2e",
+                      "primary-fixed": "#bcf0ae",
+                      "on-tertiary-fixed-variant": "#005313",
+                      "surface-container-lowest": "#ffffff",
+                      "on-primary-fixed": "#002201",
+                      "on-surface-variant": "#42493e",
+                      "inverse-on-surface": "#f3f0f0",
+                      "surface-dim": "#dcd9d9",
+                      "tertiary-fixed-dim": "#78dc77",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-fixed": "#301400",
+                      "on-tertiary-fixed": "#002204",
+                      "error-container": "#ffdad6",
+                      "surface-variant": "#e4e2e1",
+                      "secondary-container": "#fdc39a",
+                      "surface-bright": "#fbf9f8",
+                      "tertiary-fixed": "#94f990"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "gutter": "16px",
+                      "xl": "32px",
+                      "base": "4px",
+                      "margin-desktop": "32px",
+                      "md": "16px",
+                      "sm": "8px",
+                      "lg": "24px",
+                      "xs": "4px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Inter"],
+                      "title-md": ["Inter"],
+                      "body-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "label-md": ["Inter"]
+              },
+              "fontSize": {
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                      "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed overflow-x-hidden pb-24">
+<!-- Top App Bar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface shadow-sm">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform hover:bg-surface-container-high rounded-full p-2">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-display-lg text-headline-lg-mobile font-bold text-primary">AGROCONNECT</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="active:scale-95 transition-transform hover:bg-surface-container-high rounded-full p-2">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</button>
+</div>
+</header>
+<main class="mt-16 max-w-7xl mx-auto px-4 md:px-margin-desktop py-md">
+<!-- Hero Section: Image Gallery & Top Info -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg mb-lg">
+<!-- Product Gallery (Bento Style) -->
+<div class="lg:col-span-7 grid grid-cols-4 grid-rows-2 gap-4 h-[400px] md:h-[500px]">
+<div class="col-span-4 md:col-span-3 row-span-2 relative rounded-xl overflow-hidden shadow-sm group">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional close-up shot of high-quality Colombian Arabica coffee beans being sorted by hand in a sunlit agricultural facility. The lighting is warm and natural, emphasizing the rich brown textures of the beans. The scene is clean, minimal, and premium, following the brand's aesthetic of professional agricultural vitality. Deep greens and earthy browns dominate the color palette." src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&amp;fit=crop&amp;q=80&amp;w=1000">
+<div class="absolute top-4 left-4 bg-primary text-on-primary px-3 py-1 rounded-full text-label-sm font-label-sm flex items-center gap-2">
+<span class="w-2 h-2 bg-white rounded-full animate-pulse"></span>
+                        LIVE AUCTION
+                    </div>
+</div>
+<div class="hidden md:block col-span-1 row-span-1 rounded-xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover" data-alt="A wide panoramic shot of a lush green coffee plantation in the mountains of Quindio, Colombia. The morning mist rolls over the rolling hills under a soft golden sun. The visual style is crisp and modern, emphasizing the vastness and fertility of the land. Pristine agricultural environment with vibrant leaf greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZuOxqRqeQ6jktftman_23zmzepGIyTuoV2nzKRwMcTXSGu5PVYyIqbhZAePZ6iEa39vvcdq3-216rbN0_dk3YDzgPFgt2yVm-OMwIUvZSllDMmsS9XGo9VcxAe0Qu6OZigBSTy4SM3xvd2XIlh0EcTzPf3lTS3aoOxw3gResmnaXnfdXw21nkeCd3P9JpcACoxGRckWv3SwOLrXNO2IIRfh0WlDIns9FtvMt2ymBiNo616YePxwcOiTl0ZWStwtIdv4RZPMkggVc">
+</div>
+<div class="hidden md:block col-span-1 row-span-1 rounded-xl overflow-hidden shadow-sm relative">
+<img class="w-full h-full object-cover" data-alt="Detail of a burlap sack filled with green unroasted coffee beans, branded with a clean minimalist logo. The focus is sharp on the texture of the fabric and the beans. High-end product photography style with soft ambient shadows and an off-white background context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfWRm5Gmpxqhh5bqJEzipXIaM-ubrJehuRN1EgcoLSUMYL6iIWSvywC0pJsOp7jWq7dqJvZLijJGKaBVjvD0VYBw6LZsyVcfoo23M6gYyJ-s75Oegkwq7JsB8lPBfWStTfN8FI0XM03OTfww4igcP4OMeLWskK2Pa9YKapvBPC0uFZSvJ4-AoZPWSoCoGfb4LWsnJ5_nNiH63AkRIKpPboNTtbrLYF5WVzBdstEtQ4Hy_t99GzVHcV23RbRw4W1Xcanh4EskNRMy0">
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center text-white font-bold text-lg cursor-pointer">+4</div>
+</div>
+</div>
+<!-- Auction Sidebar -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<div class="bg-surface-container-lowest p-lg rounded-xl shadow-[0_4px_12px_rgba(21,66,18,0.05)] border border-outline-variant/30">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-1">Lote #482: Tomate Milano</h2>
+<p class="text-on-surface-variant font-label-md">Origen: Pitalito, Huila</p>
+</div>
+<button class="text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-secondary">schedule</span>
+<div class="flex gap-2 text-primary font-bold">
+<div class="flex flex-col items-center bg-surface-container-high px-2 py-1 rounded-lg min-w-[3rem]">
+<span id="timer-h" class="">02</span>
+<span class="text-[10px] uppercase tracking-tighter">Hrs</span>
+</div>
+<span class="">:</span>
+<div class="flex flex-col items-center bg-surface-container-high px-2 py-1 rounded-lg min-w-[3rem]">
+<span id="timer-m" class="">45</span>
+<span class="text-[10px] uppercase tracking-tighter">Min</span>
+</div>
+<span class="">:</span>
+<div class="flex flex-col items-center bg-surface-container-high px-2 py-1 rounded-lg min-w-[3rem]">
+<span id="timer-s" class="">11</span>
+<span class="text-[10px] uppercase tracking-tighter">Seg</span>
+</div>
+</div>
+</div>
+<div class="bg-primary-container/10 p-4 rounded-xl mb-6">
+<p class="text-on-surface-variant text-label-sm mb-1">Oferta Actual</p>
+<div class="flex items-baseline gap-2">
+<h3 class="text-headline-lg text-primary font-bold">$1.250.000</h3>
+<span class="text-on-surface-variant text-label-sm">COP</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold text-title-md hover:bg-primary-container transition-colors active:scale-[0.98] mb-4">
+                        Pujar Ahora
+                    </button>
+<div class="flex justify-between text-label-sm text-on-surface-variant px-2">
+<span class="">Base: $10.000.000</span>
+<span class="">12 Pujas realizadas</span>
+</div>
+</div>
+<!-- Live Bid History -->
+<div class="bg-surface-container-low p-md rounded-xl border border-outline-variant/20 overflow-hidden">
+<h4 class="font-label-md text-primary mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">history</span>
+                        Historial de Pujas
+                    </h4>
+<div class="space-y-3 max-h-40 overflow-y-auto pr-2 hide-scrollbar">
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/10">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center text-[10px] font-bold">JD</div>
+<span class="text-label-sm">Jorge Duarte</span>
+</div>
+<span class="text-label-sm font-bold text-primary">$12.450k</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/10 opacity-70">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-[10px] font-bold">AL</div>
+<span class="text-label-sm">Ana López</span>
+</div>
+<span class="text-label-sm font-bold">$12.300k</span>
+</div>
+<div class="flex justify-between items-center py-2 opacity-50">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-[10px] font-bold">RM</div>
+<span class="text-label-sm">Roberto M.</span>
+</div>
+<span class="text-label-sm font-bold">$12.150k</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Details Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
+<!-- Main Content -->
+<div class="lg:col-span-8 space-y-lg">
+<!-- Description -->
+<section>
+<h3 class="font-title-md text-primary mb-4">Descripción del Producto</h3>
+<div class="prose text-on-surface-variant leading-relaxed">
+<p class="mb-4">Este lote de Tomate Milano de primera calidad ha sido cosechado bajo estándares de agricultura protegida. Los frutos presentan una maduración uniforme, firmeza ideal para transporte y un color rojo intenso característico de la variedad.</p>
+<ul class="grid grid-cols-2 gap-4 list-none p-0">
+<li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary">eco</span>
+<div>
+<p class="text-[10px] uppercase text-on-surface-variant font-bold">Variedad</p>
+<p class="text-label-md font-bold">Milano (Larga Vida)</p>
+</div>
+</li>
+<li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary">weight</span>
+<div>
+<p class="text-[10px] uppercase text-on-surface-variant font-bold">Cantidad</p>
+<p class="text-label-md font-bold">50 Canastillas</p>
+</div>
+</li>
+<li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary">star</span>
+<div>
+<p class="text-[10px] uppercase text-on-surface-variant font-bold">Puntaje SCA</p>
+<p class="text-label-md font-bold">86.5 pts</p>
+</div>
+</li>
+<li class="flex items-center gap-3 bg-white p-3 rounded-lg border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary">verified</span>
+<div>
+<p class="text-[10px] uppercase text-on-surface-variant font-bold">Certificación</p>
+<p class="text-label-md font-bold">Rainforest Alliance</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<!-- Producer Profile -->
+<section class="bg-surface-container-low p-lg rounded-2xl border border-outline-variant/20">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="w-20 h-20 rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A portrait of a proud Colombian coffee farmer in his late 50s, wearing a traditional straw hat and a clean white shirt. He is standing in front of his coffee plants. The lighting is soft and natural, emphasizing his friendly yet professional expression. The aesthetic is warm, grounded, and trust-inducing, perfectly reflecting the AgroConnect producer identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBALkZ1V9kC9EhzISBy5hmUc1mHmWqG0-fyaI2DuOsHPcTNufpsJOJABPztWS_JyJSmBUpxRo2hIVDTPJGly-RR6eH_FhvT10henTY6ynrkwXzTEEMVIzAWLElATnrx-MR6ECcPP0jILbFSL0__HMV1JGNQswIspCJ48roQDXAZJ8HRiWy18uBiVMEhUdlQ3OEjhMtaNgwSfPvgKLUqzvIMEdw_zQsPAzXBjZFF-SOg44iChOUFfGCCz8StvwFDEEEFOHISGN6xbgw">
+</div>
+<div>
+<h4 class="font-title-md text-on-surface">Carlos Arturo Restrepo</h4>
+<p class="text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">verified</span>
+                                    Productor verificado desde 2018
+                                </p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-bold text-sm">4.9</span>
+<span class="text-on-surface-variant text-xs">(128 reseñas)</span>
+</div>
+</div>
+</div>
+<button class="border border-secondary text-secondary px-6 py-2 rounded-xl font-label-md hover:bg-secondary-fixed transition-colors active:scale-95">
+                            Ver Perfil
+                        </button>
+</div>
+</section>
+<!-- Location Map -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-title-md text-primary">Ubicación del Lote</h3>
+<p class="text-on-surface-variant text-label-sm">Pitalito, Huila - Colombia</p>
+</div>
+<div class="w-full h-64 rounded-2xl overflow-hidden border border-outline-variant/20 relative group">
+<div class="w-full h-full bg-surface-container-highest flex items-center justify-center">
+<img class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 transition-all duration-700" data-location="Pitalito, Huila, Colombia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5gFbfgX4lHrlxiKTzUPX1mPBbW5ZpQB2CCGzHxp0qUMiz2ancYAUOXZmk4SW-W70F0iRs3QU7122kMmwTGtpGMq5F63tb-7O9-Vah8F6Jn8kGPqwXMcUbwMHELyFeTYwQ9g1kdw6u0m8eRFb_0YrBOx3PFljNGw_CVSj4PxQafZv_4xdI6lflBq2tHlYcGHR6UW6YsXWSAaN9ySJeh88nz84ZlWVtXpbG39po_cWqOuWiflRMVDEOZFiOPL5Axd7n5taKc_eY7OQ">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="relative">
+<div class="absolute -top-12 -left-1/2 transform -translate-x-1/2 bg-white text-primary px-3 py-1 rounded shadow-lg text-xs font-bold whitespace-nowrap">
+                                        Finca La Esperanza
+                                    </div>
+<span class="material-symbols-outlined text-primary text-4xl animate-bounce" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-4 right-4 bg-white/90 backdrop-blur-sm p-2 rounded-lg shadow-sm text-[10px] text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-xs">navigation</span>
+                            GPS: 1.8514° N, 76.0494° W
+                        </div>
+</div>
+</section>
+</div>
+<!-- Side Cards (Desktop Only / Optional Info) -->
+<div class="lg:col-span-4 space-y-lg">
+<div class="bg-white p-6 rounded-2xl border border-outline-variant/20 shadow-sm">
+<h5 class="font-label-md text-primary mb-4">Logística &amp; Envío</h5>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">local_shipping</span>
+<div>
+<p class="text-label-sm font-bold">Transporte disponible</p>
+<p class="text-[11px] text-on-surface-variant">Coordinado por AgroConnect Logística</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">payments</span>
+<div>
+<p class="text-label-sm font-bold">Pago Seguro</p>
+<p class="text-[11px] text-on-surface-variant">Depósito en garantía (Escrow)</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="bg-tertiary text-on-tertiary p-6 rounded-2xl shadow-lg relative overflow-hidden">
+<div class="relative z-10">
+<h5 class="font-label-md mb-2">Garantía de Calidad</h5>
+<p class="text-xs opacity-90 leading-relaxed mb-4">Este producto ha sido inspeccionado por peritos agrónomos certificados. Cumple con todos los estándares de exportación.</p>
+<button class="text-[11px] font-bold underline underline-offset-4">Ver certificado PDF</button>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-8xl opacity-10 rotate-12">verified_user</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 pb-4 pt-2 bg-surface dark:bg-surface-container-lowest shadow-[0_-4px_12px_rgba(21,66,18,0.05)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-sm text-label-sm">Auctions</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">Post</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 hover:bg-surface-container-high transition-colors active:scale-90" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<script>
+        // Simple countdown logic
+        let hours = 2;
+        let minutes = 45;
+        let seconds = 12;
+
+        const hEl = document.getElementById('timer-h');
+        const mEl = document.getElementById('timer-m');
+        const sEl = document.getElementById('timer-s');
+
+        function updateTimer() {
+            if (seconds > 0) {
+                seconds--;
+            } else {
+                if (minutes > 0) {
+                    minutes--;
+                    seconds = 59;
+                } else {
+                    if (hours > 0) {
+                        hours--;
+                        minutes = 59;
+                        seconds = 59;
+                    }
+                }
+            }
+
+            hEl.textContent = hours.toString().padStart(2, '0');
+            mEl.textContent = minutes.toString().padStart(2, '0');
+            sEl.textContent = seconds.toString().padStart(2, '0');
+        }
+
+        setInterval(updateTimer, 1000);
+
+        // Micro-interaction for bidding
+        const bidButton = document.querySelector('button.bg-primary');
+        bidButton.addEventListener('click', () => {
+            const currentBid = document.querySelector('h3.text-primary');
+            let value = parseInt(currentBid.textContent.replace('$', '').replace(/\./g, ''));
+            value += 50000; // Increment 50k
+            
+            // Visual feedback
+            currentBid.classList.add('scale-105', 'text-secondary');
+            setTimeout(() => {
+                currentBid.textContent = '$' + value.toLocaleString('es-CO');
+                currentBid.classList.remove('scale-105', 'text-secondary');
+            }, 100);
+        });
+    </script>
+
+
+</body></html>

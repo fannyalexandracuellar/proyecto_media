@@ -1,0 +1,299 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AGROCONNECT - ¡Subasta Ganada!</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        
+        .confetti-piece {
+            position: absolute;
+            width: 8px;
+            height: 16px;
+            background: #2d5a27;
+            top: -20px;
+            opacity: 0;
+            animation: fall 3s infinite linear;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .code-reveal-animate {
+            animation: slideUp 0.4s ease-out forwards;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#23501e",
+                        "on-error-container": "#93000a",
+                        "background": "#fbf9f8",
+                        "primary-container": "#2d5a27",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#005e17",
+                        "on-surface": "#1b1c1c",
+                        "tertiary": "#00440e",
+                        "inverse-primary": "#a1d494",
+                        "primary-fixed-dim": "#a1d494",
+                        "surface": "#fbf9f8",
+                        "inverse-surface": "#303030",
+                        "surface-container-highest": "#e4e2e1",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae8e7",
+                        "on-tertiary-container": "#75d974",
+                        "secondary-fixed": "#ffdcc5",
+                        "surface-container-low": "#f6f3f2",
+                        "outline": "#72796e",
+                        "on-primary-container": "#9dd090",
+                        "secondary-fixed-dim": "#f4bb92",
+                        "outline-variant": "#c2c9bb",
+                        "on-background": "#1b1c1c",
+                        "secondary": "#805533",
+                        "on-secondary-fixed-variant": "#653d1e",
+                        "surface-tint": "#3b6934",
+                        "surface-container": "#f0eded",
+                        "primary": "#154212",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#794e2e",
+                        "primary-fixed": "#bcf0ae",
+                        "on-tertiary-fixed-variant": "#005313",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#002201",
+                        "on-surface-variant": "#42493e",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary-fixed-dim": "#78dc77",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#301400",
+                        "on-tertiary-fixed": "#002204",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e2e1",
+                        "secondary-container": "#fdc39a",
+                        "surface-bright": "#fbf9f8",
+                        "tertiary-fixed": "#94f990"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "margin-desktop": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface shadow-sm">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-display-lg text-headline-lg-mobile font-bold text-primary">AGROCONNECT</h1>
+</div>
+<div class="flex items-center">
+<button class="active:scale-95 transition-transform text-primary p-2 hover:bg-surface-container-high rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<!-- Confetti Container -->
+<div class="fixed inset-0 pointer-events-none z-40" id="confetti-container"><div class="confetti-piece" style="left: 35.2579vw; animation-delay: 0.377193s; background-color: rgb(45, 90, 39); transform: rotate(88.0228deg);"></div><div class="confetti-piece" style="left: 22.2037vw; animation-delay: 0.31711s; background-color: rgb(21, 66, 18); transform: rotate(24.4677deg);"></div><div class="confetti-piece" style="left: 96.6906vw; animation-delay: 0.290604s; background-color: rgb(253, 195, 154); transform: rotate(24.2003deg);"></div><div class="confetti-piece" style="left: 21.0324vw; animation-delay: 1.07662s; background-color: rgb(117, 217, 116); transform: rotate(212.02deg);"></div><div class="confetti-piece" style="left: 85.2884vw; animation-delay: 1.34813s; background-color: rgb(45, 90, 39); transform: rotate(89.0504deg);"></div><div class="confetti-piece" style="left: 86.9356vw; animation-delay: 0.631626s; background-color: rgb(21, 66, 18); transform: rotate(134.78deg);"></div><div class="confetti-piece" style="left: 90.8681vw; animation-delay: 0.473735s; background-color: rgb(45, 90, 39); transform: rotate(119.892deg);"></div><div class="confetti-piece" style="left: 15.542vw; animation-delay: 0.943178s; background-color: rgb(117, 217, 116); transform: rotate(173.281deg);"></div><div class="confetti-piece" style="left: 9.4084vw; animation-delay: 1.37287s; background-color: rgb(21, 66, 18); transform: rotate(159.424deg);"></div><div class="confetti-piece" style="left: 76.8811vw; animation-delay: 1.38184s; background-color: rgb(253, 195, 154); transform: rotate(123.97deg);"></div><div class="confetti-piece" style="left: 88.3388vw; animation-delay: 0.87247s; background-color: rgb(117, 217, 116); transform: rotate(291.409deg);"></div><div class="confetti-piece" style="left: 81.3261vw; animation-delay: 1.72137s; background-color: rgb(21, 66, 18); transform: rotate(162.571deg);"></div><div class="confetti-piece" style="left: 70.0649vw; animation-delay: 0.0339655s; background-color: rgb(157, 208, 144); transform: rotate(38.9559deg);"></div><div class="confetti-piece" style="left: 72.5886vw; animation-delay: 1.61333s; background-color: rgb(117, 217, 116); transform: rotate(105.808deg);"></div><div class="confetti-piece" style="left: 57.0785vw; animation-delay: 1.31586s; background-color: rgb(21, 66, 18); transform: rotate(262.305deg);"></div><div class="confetti-piece" style="left: 14.5658vw; animation-delay: 1.57639s; background-color: rgb(45, 90, 39); transform: rotate(73.2626deg);"></div><div class="confetti-piece" style="left: 12.661vw; animation-delay: 0.543526s; background-color: rgb(21, 66, 18); transform: rotate(188.8deg);"></div><div class="confetti-piece" style="left: 97.2689vw; animation-delay: 1.14435s; background-color: rgb(157, 208, 144); transform: rotate(125.378deg);"></div><div class="confetti-piece" style="left: 3.63493vw; animation-delay: 1.72306s; background-color: rgb(117, 217, 116); transform: rotate(292.764deg);"></div><div class="confetti-piece" style="left: 74.6298vw; animation-delay: 0.541107s; background-color: rgb(253, 195, 154); transform: rotate(227.115deg);"></div><div class="confetti-piece" style="left: 44.0188vw; animation-delay: 0.398192s; background-color: rgb(45, 90, 39); transform: rotate(181.769deg);"></div><div class="confetti-piece" style="left: 56.9435vw; animation-delay: 0.837897s; background-color: rgb(21, 66, 18); transform: rotate(153.813deg);"></div><div class="confetti-piece" style="left: 93.516vw; animation-delay: 1.48011s; background-color: rgb(253, 195, 154); transform: rotate(316.255deg);"></div><div class="confetti-piece" style="left: 7.06481vw; animation-delay: 1.43262s; background-color: rgb(45, 90, 39); transform: rotate(54.7359deg);"></div><div class="confetti-piece" style="left: 35.1959vw; animation-delay: 0.479652s; background-color: rgb(45, 90, 39); transform: rotate(65.1522deg);"></div><div class="confetti-piece" style="left: 1.60805vw; animation-delay: 1.39568s; background-color: rgb(117, 217, 116); transform: rotate(140.769deg);"></div><div class="confetti-piece" style="left: 99.3152vw; animation-delay: 0.295327s; background-color: rgb(253, 195, 154); transform: rotate(351.151deg);"></div><div class="confetti-piece" style="left: 30.6609vw; animation-delay: 1.95952s; background-color: rgb(45, 90, 39); transform: rotate(336.532deg);"></div><div class="confetti-piece" style="left: 76.1795vw; animation-delay: 1.54045s; background-color: rgb(45, 90, 39); transform: rotate(192.809deg);"></div><div class="confetti-piece" style="left: 48.7244vw; animation-delay: 1.01066s; background-color: rgb(21, 66, 18); transform: rotate(30.8633deg);"></div><div class="confetti-piece" style="left: 4.5769vw; animation-delay: 1.72798s; background-color: rgb(21, 66, 18); transform: rotate(135.695deg);"></div><div class="confetti-piece" style="left: 12.8383vw; animation-delay: 0.339495s; background-color: rgb(21, 66, 18); transform: rotate(321.098deg);"></div><div class="confetti-piece" style="left: 13.1365vw; animation-delay: 0.714654s; background-color: rgb(21, 66, 18); transform: rotate(333.977deg);"></div><div class="confetti-piece" style="left: 17.7438vw; animation-delay: 1.0385s; background-color: rgb(157, 208, 144); transform: rotate(126.125deg);"></div><div class="confetti-piece" style="left: 82.655vw; animation-delay: 0.583945s; background-color: rgb(253, 195, 154); transform: rotate(270.907deg);"></div><div class="confetti-piece" style="left: 42.9781vw; animation-delay: 1.91042s; background-color: rgb(45, 90, 39); transform: rotate(261.511deg);"></div><div class="confetti-piece" style="left: 32.4721vw; animation-delay: 1.40341s; background-color: rgb(21, 66, 18); transform: rotate(156.48deg);"></div><div class="confetti-piece" style="left: 97.2578vw; animation-delay: 0.920093s; background-color: rgb(45, 90, 39); transform: rotate(116.918deg);"></div><div class="confetti-piece" style="left: 68.2369vw; animation-delay: 0.337763s; background-color: rgb(157, 208, 144); transform: rotate(313.173deg);"></div><div class="confetti-piece" style="left: 55.4711vw; animation-delay: 1.53953s; background-color: rgb(45, 90, 39); transform: rotate(226.642deg);"></div></div>
+<main class="pt-24 pb-32 px-4 max-w-lg mx-auto">
+<!-- Success Animation -->
+<div class="relative w-full h-48 mb-6 flex items-center justify-center overflow-hidden rounded-xl bg-primary-container/10 border border-primary/20">
+<div class="z-10 flex flex-col items-center">
+<div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center shadow-lg transform scale-110 animate-bounce">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: &quot;FILL&quot; 1;">nutrition</span>
+</div>
+<div class="mt-4 bg-primary text-white px-4 py-1 rounded-full font-label-md text-label-md">
+                    SUBASTA GANADA
+                </div>
+</div>
+</div>
+<!-- Celebration Message -->
+<section class="text-center mb-8">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2">¡Felicidades!</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Has ganado la subasta para el lote seleccionado.</p>
+</section>
+<!-- Winner Summary Card -->
+<div class="glass-card rounded-2xl p-6 shadow-sm mb-8 border-l-4 border-l-primary">
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-title-md text-title-md text-on-surface">Lote #482: Tomate Milano</h3>
+<p class="font-label-md text-label-md text-on-surface-variant">Meta, Colombia</p>
+</div>
+<div class="bg-surface-container-high rounded-lg p-2 text-center min-w-[80px]">
+<p class="text-[10px] uppercase font-bold text-on-surface-variant">Cantidad</p>
+<p class="font-title-md text-primary">50 Canastillas</p>
+</div>
+</div>
+<div class="h-px bg-outline-variant/50"></div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="font-label-sm text-on-surface-variant uppercase mb-1">Productor</p>
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px] text-on-secondary-container">person</span>
+</div>
+<span class="font-label-md text-on-surface">Finca El Paraíso</span>
+</div>
+</div>
+<div class="text-right">
+<p class="font-label-sm text-on-surface-variant uppercase mb-1">Precio Ganador</p>
+<p class="font-title-md text-primary font-bold">$42,500,000</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Code Generation Flow -->
+<div class="mb-8" id="code-section">
+<!-- Initial State: Generate Button -->
+<div id="initial-action">
+<button class="w-full h-16 bg-primary text-white rounded-xl font-label-md text-lg flex items-center justify-center gap-3 hover:bg-primary-container transition-all active:scale-95 shadow-lg" onclick="generateCode()">
+<span class="material-symbols-outlined">key</span>
+                    Generar código de transacción
+                </button>
+<p class="text-center mt-3 text-sm text-on-surface-variant">Genera el código para confirmar la validez con el productor.</p>
+</div>
+<!-- Result State: Hidden by default -->
+<div class="hidden code-reveal-animate" id="revealed-code">
+<div class="bg-primary-container/10 border-2 border-dashed border-primary/30 rounded-2xl p-6 text-center mb-6">
+<p class="font-label-sm text-primary uppercase font-bold tracking-widest mb-2">Código de Transacción</p>
+<div class="flex items-center justify-center gap-3">
+<span class="text-4xl font-mono font-bold text-primary tracking-widest">AGRO-7X9P2</span>
+<button class="text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined">content_copy</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full h-14 bg-primary text-white rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary-container transition-all active:scale-95 shadow-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        Ir al chat con el productor
+                    </button>
+<button class="w-full h-12 border border-primary text-primary rounded-xl font-label-md text-label-md flex items-center justify-center gap-2 hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-sm">download</span>
+                        Descargar Comprobante
+                    </button>
+</div>
+</div>
+</div>
+<!-- Protection Badge -->
+<div class="flex items-center justify-center gap-2 text-on-surface-variant bg-surface-container-low py-3 rounded-xl mb-8">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+<span class="text-sm font-medium">Esta transacción está protegida por AgroConnect Escrow</span>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 pb-4 pt-2 bg-surface shadow-[0_-4px_12px_rgba(21,66,18,0.05)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-sm text-label-sm">Auctions</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">Post</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">Chat</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</div>
+</nav>
+<script>
+        // Simple Confetti Generator
+        function createConfetti() {
+            const container = document.getElementById('confetti-container');
+            const colors = ['#2d5a27', '#154212', '#9dd090', '#75d974', '#fdc39a'];
+            
+            for (let i = 0; i < 40; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti-piece';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.animationDelay = Math.random() * 2 + 's';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+                container.appendChild(confetti);
+            }
+        }
+
+        function generateCode() {
+            const initial = document.getElementById('initial-action');
+            const revealed = document.getElementById('revealed-code');
+            
+            initial.classList.add('hidden');
+            revealed.classList.remove('hidden');
+            
+            // Re-trigger confetti for extra celebration
+            createConfetti();
+        }
+
+        window.onload = createConfetti;
+    </script>
+
+
+</body></html>

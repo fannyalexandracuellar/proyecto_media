@@ -1,0 +1,195 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AGROCONNECT | Bienvenido</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#23501e",
+                        "on-error-container": "#93000a",
+                        "background": "#fbf9f8",
+                        "primary-container": "#2d5a27",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#005e17",
+                        "on-surface": "#1b1c1c",
+                        "tertiary": "#00440e",
+                        "inverse-primary": "#a1d494",
+                        "primary-fixed-dim": "#a1d494",
+                        "surface": "#fbf9f8",
+                        "inverse-surface": "#303030",
+                        "surface-container-highest": "#e4e2e1",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae8e7",
+                        "on-tertiary-container": "#75d974",
+                        "secondary-fixed": "#ffdcc5",
+                        "surface-container-low": "#f6f3f2",
+                        "outline": "#72796e",
+                        "on-primary-container": "#9dd090",
+                        "secondary-fixed-dim": "#f4bb92",
+                        "outline-variant": "#c2c9bb",
+                        "on-background": "#1b1c1c",
+                        "secondary": "#805533",
+                        "on-secondary-fixed-variant": "#653d1e",
+                        "surface-tint": "#3b6934",
+                        "surface-container": "#f0eded",
+                        "primary": "#154212",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#794e2e",
+                        "primary-fixed": "#bcf0ae",
+                        "on-tertiary-fixed-variant": "#005313",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#002201",
+                        "on-surface-variant": "#42493e",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary-fixed-dim": "#78dc77",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#301400",
+                        "on-tertiary-fixed": "#002204",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e2e1",
+                        "secondary-container": "#fdc39a",
+                        "surface-bright": "#fbf9f8",
+                        "tertiary-fixed": "#94f990"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-overlay {
+            background: linear-gradient(180deg, rgba(21, 66, 18, 0.4) 0%, rgba(21, 66, 18, 0.9) 100%);
+        }
+        .welcome-card-anim {
+            animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes slideUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background overflow-hidden">
+<!-- Hero Background Wrapper -->
+<div class="relative min-h-screen w-full flex flex-col items-center justify-between overflow-hidden">
+<!-- Background Image with data-alt prompt -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[10000ms] scale-110 hover:scale-100" data-alt="A breathtaking aerial view of a lush Colombian coffee plantation nestled in the rolling green mountains of the Quindío region during the golden hour. The sunlight filters through soft morning mist, highlighting the vibrant deep green coffee shrubs and tall wax palms. The color palette is dominated by rich emerald greens, warm golden yellows, and soft blue shadows, creating a serene and vital atmosphere. The scene is captured in a professional, high-end photography style that emphasizes depth and the vastness of the fertile agricultural landscape." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxAPlssIddDSSOsUrAnKQM53GcmqReX2qR55HqByRQj2Pelaoe6sFdeCkFHQUWfUQh7rGSybAkp30wBZWVioHlA74r5NOMJAb0o-r05ayDWI9F_4AFK-pPLudfBRz4jKB_mgS8BHYAidqD6-y1HWMYSNcd0h0CwjHrmEx8b3wJep060oTD2Lj2VhYQ4pQGpcM5fd5PV_hbeYNqa9zo2g-yEFUmJL1GDHmqhS0n2jpnGSq1fFgmUYMlzb7jDJ8mPw_g6oGNXGXcf34')">
+</div>
+<!-- Gradient Overlay for Contrast -->
+<div class="absolute inset-0 glass-overlay"></div>
+</div>
+<!-- Top Content: Brand Identity -->
+<div class="relative z-10 w-full px-margin-mobile pt-16 flex flex-col items-center">
+<div class="mb-4">
+<!-- Large Logo Placeholder -->
+<div class="flex items-center justify-center bg-white/10 backdrop-blur-md rounded-xl p-4 mb-6 border border-white/20">
+<span class="material-symbols-outlined text-primary-fixed text-[64px]" style="font-variation-settings: 'FILL' 1;">agriculture</span>
+</div>
+</div>
+<h1 class="font-display-lg text-headline-lg-mobile text-white tracking-tight text-center drop-shadow-md">
+                AGROCONNECT
+            </h1>
+<div class="h-1 w-12 bg-tertiary-fixed rounded-full mt-2"></div>
+</div>
+<!-- Bottom Content: Welcome & Actions -->
+<div class="relative z-10 w-full max-w-md px-margin-mobile pb-12 welcome-card-anim">
+<div class="text-center mb-10">
+<p class="font-body-lg text-white/90 mb-2 opacity-80 uppercase tracking-widest text-[12px] font-bold">
+                    El Mercado Digital del Campo
+                </p>
+<h2 class="font-headline-lg-mobile text-white text-center leading-tight">
+                    Conectando el campo colombiano
+                </h2>
+<p class="font-body-md text-white/70 mt-4 px-4">
+                    La plataforma líder de subastas agrícolas que une a productores y compradores sin intermediarios.
+                </p>
+</div>
+<div class="space-y-4">
+<!-- Primary Action -->
+<button class="w-full h-14 bg-primary text-white font-label-md text-label-md rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-all shadow-xl shadow-black/20">
+<span>Iniciar Sesión</span>
+<span class="material-symbols-outlined text-[20px]">login</span>
+</button>
+<!-- Secondary Action -->
+<button class="w-full h-14 bg-white/10 backdrop-blur-md border border-white/30 text-white font-label-md text-label-md rounded-xl flex items-center justify-center gap-2 hover:bg-white/20 active:scale-95 transition-all">
+<span>Crear Cuenta</span>
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+</button>
+</div>
+<!-- Footer Small Print -->
+<div class="mt-8 text-center">
+<p class="text-white/40 font-label-sm text-label-sm">
+                    Al continuar, aceptas nuestros Términos y Condiciones.
+                </p>
+</div>
+</div>
+<!-- Atmospheric Micro-interaction Elements -->
+<div class="absolute top-1/4 left-10 w-24 h-24 bg-tertiary/20 blur-[60px] rounded-full pointer-events-none"></div>
+<div class="absolute bottom-1/4 right-10 w-32 h-32 bg-primary/20 blur-[80px] rounded-full pointer-events-none"></div>
+</div>
+<script>
+        // Simple micro-interaction for button press feel
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('touchstart', function() {
+                this.classList.add('brightness-90');
+            });
+            button.addEventListener('touchend', function() {
+                this.classList.remove('brightness-90');
+            });
+        });
+
+        // Slow parallax effect on mouse move for desktop
+        if (window.innerWidth > 1024) {
+            document.addEventListener('mousemove', (e) => {
+                const bg = document.querySelector('.bg-cover');
+                const x = (window.innerWidth - e.pageX * 2) / 100;
+                const y = (window.innerHeight - e.pageY * 2) / 100;
+                bg.style.transform = `scale(1.1) translateX(${x}px) translateY(${y}px)`;
+            });
+        }
+    </script>
+</body></html>

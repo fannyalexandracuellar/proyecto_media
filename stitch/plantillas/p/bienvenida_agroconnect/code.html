@@ -1,0 +1,148 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AGROCONNECT | Bienvenido</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#538A13", // Verde principal
+                        "dark-green": "#0D4F34", // Verde oscuro
+                        "olive": "#99B384", // Verde oliva
+                        "light-green": "#ACF26E", // Verde claro
+                        "beige": "#F5F5DC", // Beige
+                        "light-blue": "#A2C6D4", // Azul claro
+                        "background": "#F5F5DC", // Beige as secondary background
+                        "on-background": "#0D4F34",
+                        "surface": "#FFFFFF"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .gradient-overlay {
+            background: linear-gradient(180deg, rgba(13, 79, 52, 0.4) 0%, rgba(13, 79, 52, 0.85) 100%);
+        }
+        .welcome-card-anim {
+            animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @keyframes slideUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-beige text-dark-green overflow-hidden">
+<!-- Hero Background Wrapper -->
+<div class="relative min-h-screen w-full flex flex-col items-center justify-between overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[10000ms] scale-110 hover:scale-100" data-alt="A serene landscape of Colombian agriculture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxAPlssIddDSSOsUrAnKQM53GcmqReX2qR55HqByRQj2Pelaoe6sFdeCkFHQUWfUQh7rGSybAkp30wBZWVioHlA74r5NOMJAb0o-r05ayDWI9F_4AFK-pPLudfBRz4jKB_mgS8BHYAidqD6-y1HWMYSNcd0h0CwjHrmEx8b3wJep060oTD2Lj2VhYQ4pQGpcM5fd5PV_hbeYNqa9zo2g-yEFUmJL1GDHmqhS0n2jpnGSq1fFgmUYMlzb7jDJ8mPw_g6oGNXGXcf34')">
+</div>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 gradient-overlay"></div>
+</div>
+<!-- Top Content: Prominent Brand Identity -->
+<div class="relative z-10 w-full px-6 pt-20 flex flex-col items-center">
+<div class="mb-6 welcome-card-anim">
+<!-- Prominent Logo Placeholder -->
+<div class="flex items-center justify-center bg-white/20 backdrop-blur-xl rounded-2xl p-6 mb-4 border border-white/30 shadow-2xl">
+<span class="material-symbols-outlined text-light-green text-[80px]" style="font-variation-settings: 'FILL' 1;">agriculture</span>
+</div>
+</div>
+<h1 class="font-display-lg text-headline-lg-mobile text-white tracking-tight text-center drop-shadow-lg">
+                AGROCONNECT
+            </h1>
+<div class="h-1.5 w-16 bg-light-green rounded-full mt-3"></div>
+</div>
+<!-- Bottom Content: Welcome & Actions -->
+<div class="relative z-10 w-full max-w-md px-6 pb-16 welcome-card-anim">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg-mobile text-white text-center leading-tight font-bold">
+                    Conectando el campo con la ciudad
+                </h2>
+<p class="font-body-md text-white/80 mt-4 px-6">
+                    La plataforma de confianza para el comercio agrícola directo y transparente.
+                </p>
+</div>
+<div class="space-y-4">
+<!-- Primary Action: Iniciar Sesión -->
+<button class="w-full h-16 bg-primary text-white font-bold text-lg rounded-xl flex items-center justify-center gap-3 active:scale-95 transition-all shadow-xl shadow-black/30 hover:bg-primary/90">
+<span>Iniciar sesión</span>
+<span class="material-symbols-outlined text-[24px]">login</span>
+</button>
+<!-- Secondary Action: Crear Cuenta -->
+<button class="w-full h-16 bg-white text-dark-green font-bold text-lg rounded-xl flex items-center justify-center gap-3 hover:bg-beige active:scale-95 transition-all shadow-lg">
+<span>Crear cuenta</span>
+<span class="material-symbols-outlined text-[24px]">person_add</span>
+</button>
+</div>
+<!-- Footer Small Print -->
+<div class="mt-10 text-center">
+<p class="text-white/60 font-label-sm text-xs">
+                    Al continuar, aceptas nuestros Términos y Condiciones.
+                </p>
+</div>
+</div>
+<!-- Atmospheric Micro-interaction Elements -->
+<div class="absolute top-1/4 left-1/4 w-32 h-32 bg-olive/30 blur-[100px] rounded-full pointer-events-none"></div>
+<div class="absolute bottom-1/4 right-1/4 w-40 h-40 bg-primary/20 blur-[120px] rounded-full pointer-events-none"></div>
+</div>
+<script>
+        // Simple micro-interaction for button press feel
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('touchstart', function() {
+                this.classList.add('brightness-90');
+            });
+            button.addEventListener('touchend', function() {
+                this.classList.remove('brightness-90');
+            });
+        });
+
+        // Parallax effect for desktop
+        if (window.innerWidth > 1024) {
+            document.addEventListener('mousemove', (e) => {
+                const bg = document.querySelector('.bg-cover');
+                const x = (window.innerWidth - e.pageX * 2) / 150;
+                const y = (window.innerHeight - e.pageY * 2) / 150;
+                bg.style.transform = `scale(1.1) translateX(${x}px) translateY(${y}px)`;
+            });
+        }
+    </script>
+</body></html>

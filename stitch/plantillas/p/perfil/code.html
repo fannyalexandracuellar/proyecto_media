@@ -1,0 +1,287 @@
+<!DOCTYPE html><html class="light" lang="es"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>AGROCONNECT - Perfil de Usuario</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#23501e",
+                        "on-error-container": "#93000a",
+                        "background": "#fbf9f8",
+                        "primary-container": "#2d5a27",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#005e17",
+                        "on-surface": "#1b1c1c",
+                        "tertiary": "#00440e",
+                        "inverse-primary": "#a1d494",
+                        "primary-fixed-dim": "#a1d494",
+                        "surface": "#fbf9f8",
+                        "inverse-surface": "#303030",
+                        "surface-container-highest": "#e4e2e1",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae8e7",
+                        "on-tertiary-container": "#75d974",
+                        "secondary-fixed": "#ffdcc5",
+                        "surface-container-low": "#f6f3f2",
+                        "outline": "#72796e",
+                        "on-primary-container": "#9dd090",
+                        "secondary-fixed-dim": "#f4bb92",
+                        "outline-variant": "#c2c9bb",
+                        "on-background": "#1b1c1c",
+                        "secondary": "#805533",
+                        "on-secondary-fixed-variant": "#653d1e",
+                        "surface-tint": "#3b6934",
+                        "surface-container": "#f0eded",
+                        "primary": "#154212",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#794e2e",
+                        "primary-fixed": "#bcf0ae",
+                        "on-tertiary-fixed-variant": "#005313",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#002201",
+                        "on-surface-variant": "#42493e",
+                        "inverse-on-surface": "#f3f0f0",
+                        "surface-dim": "#dcd9d9",
+                        "tertiary-fixed-dim": "#78dc77",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed": "#301400",
+                        "on-tertiary-fixed": "#002204",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e4e2e1",
+                        "secondary-container": "#fdc39a",
+                        "surface-bright": "#fbf9f8",
+                        "tertiary-fixed": "#94f990"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "margin-desktop": "32px",
+                        "md": "16px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "title-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #fbf9f8;
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .profile-card-shadow {
+            box-shadow: 0 4px 12px rgba(21, 66, 18, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 h-16 bg-surface dark:bg-surface-dim shadow-sm">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 transition-transform hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">arrow_back</span>
+</button>
+<h1 class="font-display-lg text-headline-lg-mobile font-bold text-primary dark:text-primary-fixed-dim">AGROCONNECT</h1>
+</div>
+<button class="active:scale-95 transition-transform hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim">notifications</span>
+</button>
+</header>
+<main class="pt-20 pb-24 px-4 max-w-lg mx-auto">
+<!-- Profile Header Section -->
+<section class="flex flex-col items-center mb-8">
+<div class="relative mb-4 group">
+<div class="w-32 h-32 rounded-full overflow-hidden border-4 border-primary-container p-1 bg-surface-container shadow-lg">
+<img class="w-full h-full object-cover rounded-full" data-alt="A professional portrait of a smiling Colombian farmer in a modern workspace, wearing a clean linen shirt. The background shows a soft-focus vista of lush green coffee plantations under bright, natural daylight. The image has a clean, high-end photography style with warm, earthy tones and professional lighting that highlights reliability and expertise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXff7OV-FW0whB1uHG-dlt8HAUscaFzCFV4abXtMv1NLlaC0s5yPdjP2dMY9-nL6l3_FPHH1YPs8Mz74b8--QCHzftozS2f_EcS3uWmiNdOpz1LX2dTBzgm_DN49Wo_HGjGWgqep4iJrfCkRxJFT1hHpn7N1VyDypaL83HBnZA51S_mOvlzmVhmkQ0LHizKknWkETCiHhckXjufsUqzZnoW2YA_EflzCU5FVv12XGeI4ntebhHJjYdzAnDemMaE9i7Ldt29KjNl4E">
+</div>
+<button class="absolute bottom-0 right-0 bg-primary text-on-primary p-2 rounded-full shadow-md active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+<div class="text-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">Carlos Restrepo</h2>
+<div class="flex items-center justify-center gap-1 text-secondary">
+<span class="material-symbols-outlined fill text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">4.9</span>
+<span class="text-on-surface-variant font-body-md text-body-md ml-1">(124 reseñas)</span>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mt-2 italic px-8">Productor de Café Especial y Hortalizas y Tomate • Quindío, Colombia</p>
+</div>
+</section>
+<!-- Stats Overview -->
+<section class="grid grid-cols-3 gap-2 mb-8 bg-surface-container-low rounded-xl p-4 profile-card-shadow">
+<div class="flex flex-col items-center border-r border-outline-variant">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">12</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Subastas</span>
+</div>
+<div class="flex flex-col items-center border-r border-outline-variant">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">85</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Favoritos</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary">3</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Activas</span>
+</div>
+</section>
+<!-- Navigation List -->
+<nav class="space-y-2">
+<!-- Mis Subastas -->
+<a class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl profile-card-shadow active:scale-[0.98] transition-all group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Mis Subastas</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Gestiona tus ofertas y ventas</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<!-- Favoritos -->
+<a class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl profile-card-shadow active:scale-[0.98] transition-all group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-secondary-container/20 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Favoritos</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Productos que te interesan</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<!-- Configuración -->
+<a class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl profile-card-shadow active:scale-[0.98] transition-all group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Configuración</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Privacidad y notificaciones</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<!-- Soporte -->
+<a class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl profile-card-shadow active:scale-[0.98] transition-all group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">help</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Centro de Ayuda</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Preguntas frecuentes y soporte</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<div class="pt-4">
+<!-- Cerrar Sesión -->
+<button class="w-full flex items-center justify-center gap-2 p-4 bg-error-container/20 text-error rounded-xl active:scale-[0.98] transition-all hover:bg-error-container/30">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-md text-label-md">Cerrar Sesión</span>
+</button>
+</div>
+</nav>
+<footer class="mt-12 text-center pb-8">
+<p class="font-label-sm text-label-sm text-outline-variant">AGROCONNECT v2.4.0</p>
+<p class="font-label-sm text-label-sm text-outline-variant">Hecho con orgullo en Colombia</p>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 pb-4 pt-2 bg-surface dark:bg-surface-container-lowest shadow-[0_-4px_12px_rgba(21,66,18,0.05)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-label-sm">Auctions</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="font-label-sm text-label-sm">Post</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">chat</span>
+<span class="font-label-sm text-label-sm">Chat</span>
+</a>
+<!-- ACTIVE TAB: Profile -->
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-xl px-3 py-1 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions for list items
+        document.querySelectorAll('nav a').forEach(item => {
+            item.addEventListener('touchstart', () => {
+                item.style.backgroundColor = 'var(--surface-container-high)';
+            });
+            item.addEventListener('touchend', () => {
+                item.style.backgroundColor = '';
+            });
+        });
+
+        // Simple scroll effect for TopAppBar
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.add('shadow-sm');
+            }
+        });
+    </script>
+
+
+</body></html>
